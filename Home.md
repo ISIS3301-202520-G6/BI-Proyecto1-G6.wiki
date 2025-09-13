@@ -15,10 +15,10 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
  
 
 - Documento 
-
-[Documento Proyecto 1 E1.pdf](https://github.com/user-attachments/files/22313792/Documento.Proyecto.1.E1.pdf)
+[Documento Proyecto 1 E1.pdf](https://github.com/user-attachments/files/22314797/Introduccion.del.problema.pdf)
 
 - Video
+
 
 - Notebook
 
