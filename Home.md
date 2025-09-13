@@ -5,14 +5,17 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 # Etapa 1
 
 
-- canvas
+- Canvas
+![Canvas](https://github.com/user-attachments/assets/ca682ab3-cdf9-432a-8ca3-135acf3754d2)
+[Canvas proyecto BI 1.pdf](https://github.com/user-attachments/files/22312105/Canvas.proyecto.BI.1.pdf)
 
-- trabajo en equipo 
+- Trabajo en equipo 
 
-- documento 
+- Documento 
 
-- video
+- Video
 
-- notebook 
+- Notebook 
 
-- resultados
+- Resultados
+[predicciones.xlsx](https://github.com/user-attachments/files/22312112/predicciones.xlsx)
