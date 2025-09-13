@@ -20,6 +20,8 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - Video
 
+[Video Presentación](https://uniandes-my.sharepoint.com/:v:/g/personal/m_mantillav_uniandes_edu_co/EST8q28MbIJJh5XQlOXsvzYB1VyjO3maCC2b6ESQ9TZI2g?e=Ug3ock&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 
 - Notebook
 
