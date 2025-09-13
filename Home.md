@@ -17,5 +17,6 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - Notebook 
 
-- Resultados
+- Resultados:
+
 [predicciones.xlsx](https://github.com/user-attachments/files/22312112/predicciones.xlsx)
