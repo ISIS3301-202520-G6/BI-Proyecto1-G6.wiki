@@ -20,7 +20,8 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - Video
 
-- Notebook 
+- Notebook
+
 [Proyecto1_BI.ipynb](https://github.com/user-attachments/files/22314497/Proyecto1_BI.1.ipynb)
 
 - Resultados:
