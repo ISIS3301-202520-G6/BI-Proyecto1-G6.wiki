@@ -10,10 +10,12 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 [Canvas proyecto BI 1.pdf](https://github.com/user-attachments/files/22312105/Canvas.proyecto.BI.1.pdf)
 
 - Trabajo en equipo
+
 [Trabajo en Equipo E1.pdf](https://github.com/user-attachments/files/22313851/Trabajo.en.Equipo.E1.pdf)
  
 
 - Documento 
+
 [Documento Proyecto 1 E1.pdf](https://github.com/user-attachments/files/22313792/Documento.Proyecto.1.E1.pdf)
 
 - Video
