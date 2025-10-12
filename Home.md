@@ -32,7 +32,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 [predicciones.xlsx](https://github.com/user-attachments/files/22312112/predicciones.xlsx)
 
 
-#Etapa 2
+# Etapa 2
 
 
 - documento 
@@ -42,8 +42,9 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - datos entrenamiento 
 
+
 - video 
 
-- [creación pipeline](https://github.com/user-attachments/files/22868896/pipeline.py)
+- [creación pipeline](https://github.com/user-attachments/files/22868965/pipeline.py)
 
 - [preprocesador.py](https://github.com/user-attachments/files/22868898/preprocesador.py)
