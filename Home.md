@@ -38,7 +38,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - [Instrucciones ejecución](https://github.com/ISIS3301-202520-G6/BI-Proyecto1-G6/blob/main/README.md)
 
-- documento 
+- [Proyecto 1 - Entrega 2 - Documento](https://github.com/user-attachments/files/22892997/Proyecto.1.-.Entrega.2.pdf)
 
 - [datos balanceados ](https://github.com/user-attachments/files/22892154/Datos_etapa2_proyecto_balanceados.xlsx)
 
