@@ -40,15 +40,11 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - documento 
 
-- datos balanceados 
-[Datos_etapa2_proyecto_balanceados.xlsx](https://github.com/user-attachments/files/22892154/Datos_etapa2_proyecto_balanceados.xlsx)
+- [datos balanceados ](https://github.com/user-attachments/files/22892154/Datos_etapa2_proyecto_balanceados.xlsx)
 
+- [datos re-entrenamiento](https://github.com/user-attachments/files/22892155/Datos__reentreno.xlsx)
 
-- datos re-entrenamiento 
-[Datos__reentreno.xlsx](https://github.com/user-attachments/files/22892155/Datos__reentreno.xlsx)
-
-- Notebook con comandos de prompting 
-[ModeloGenerativoP12.ipynb](https://github.com/user-attachments/files/22892161/ModeloGenerativoP12.ipynb)
+- [Notebook con comandos de prompting](https://github.com/user-attachments/files/22892161/ModeloGenerativoP12.ipynb)
 
 - video 
 
