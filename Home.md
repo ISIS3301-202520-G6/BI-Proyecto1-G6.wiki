@@ -34,6 +34,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 # Etapa 2
 
+- [Aplicación web](https://github.com/Gabs-489/Proyecto-1-E2-BI/releases/tag/v1.0.0)
 
 - documento 
 
