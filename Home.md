@@ -36,12 +36,11 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - [Aplicación web](https://github.com/Gabs-489/Proyecto-1-E2-BI/releases/tag/v1.0.0)
 
-- [Instrucciones ejecución]()
+- [Instrucciones ejecución](https://github.com/ISIS3301-202520-G6/BI-Proyecto1-G6/blob/main/README.md)
 
 - documento 
 
 - datos balanceados 
-
 
 - datos entrenamiento 
 
