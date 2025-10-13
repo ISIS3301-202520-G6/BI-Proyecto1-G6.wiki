@@ -46,7 +46,7 @@ En esta wiki se pueden encontrar los distintos entregables que hacen parte del p
 
 - [Notebook con comandos de prompting](https://github.com/user-attachments/files/22892161/ModeloGenerativoP12.ipynb)
 
-- video 
+- [video](https://youtu.be/d-FD1VN-rrw)
 
 - [creación pipeline](https://github.com/user-attachments/files/22868965/pipeline.py)
 
